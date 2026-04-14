@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# Node / React
+node_modules/
+frontend/build/
+frontend/.env
+.DS_Store
+
+# MongoDB
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
